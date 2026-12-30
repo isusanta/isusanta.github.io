@@ -37,3 +37,5 @@ push.sh
 llm/
 start_session.py
 next_session_prompt.txt
+resume.py
+resume.txt
